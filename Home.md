@@ -2,7 +2,8 @@ Welcome to the Enlight-Image wiki!
 
 
 The problem of enlightening of shaded images. Two ways were tried to solve this problem;
-**Solution 1: **Firstly, image color space was converted from RGB to HSV. All pixels in the image are scanned to find the least valuable pixel. The average pixel value of the image is calculated by subtracting those with the lowest pixels. The average pixel value found is replaced by the value on the HSV color scale.
+
+**Solution 1:** Firstly, image color space was converted from RGB to HSV. All pixels in the image are scanned to find the least valuable pixel. The average pixel value of the image is calculated by subtracting those with the lowest pixels. The average pixel value found is replaced by the value on the HSV color scale.
 
 ![]( https://github.com/mervedadas/Enlight-Image/blob/master/wiki/enlight-1.jpg)
 
